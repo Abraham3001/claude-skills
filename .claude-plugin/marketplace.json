@@ -1,0 +1,11 @@
+{
+  "name": "abraham-skills",
+  "owner": { "name": "Abraham Aguayo" },
+  "plugins": [
+    {
+      "name": "marketing-educaquix",
+      "source": "./plugins/marketing-educaquix",
+      "description": "Playbook de marketing y Meta Ads para EducaQuix y negocios en Ecuador, con calculadora para no perder plata en la pauta."
+    }
+  ]
+}
